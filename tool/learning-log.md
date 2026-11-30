@@ -1,8 +1,8 @@
 # Tool Learning Log
 
-## Tool: **[Math.js](https://mathjs.org/)**
+## Tool: `[Math.js](https://mathjs.org/)`
 
-## Project: **Math Learning Game**
+## Project: `Math Learning Game`
 
 ### 10/24/26:
 
@@ -36,7 +36,7 @@ Calculator example:
   Code:
 
 ```js
-<input id="input" oninput="out.value = eval(value.replace(/(\d)\(/g, '$1*(').replace(/\^/g, '**'))">
+<input id="input" oninput="out.value = eval(value.replace(/(\d)\(/g, '$1*(').replace(/\^/g, '`'))">
 ```
 
 - Now my basic calculator works correctly, and can intake, and output large amount of values.<br>
@@ -96,12 +96,24 @@ Code:
 ```
 Steps:
 
-1) The code loads the libaries of Math js, and KaTeX.
+1) The code loads the libraries of Math js, and KaTeX.
 2) Creates a text box where the user can type their math equation.
 3) Creates a text area where KaTeX outputs the beautiful formatted math equation. 
 4) Creates a out area where the equation gets solved using Math js and outputs the solution, and waits till the User inputs a complete equation rather than outputting lots of errors into the console.
 
 - Sources used: [KaTeX](https://katex.org/), [KaTeX Docs](https://katex.org/docs/node), [Math.js Docs](https://mathjs.org/docs/index.html), [Mozilla](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById). 
+
+### 11/29/26
+
+#### Learning Log #4
+- Today I started messing around with how to turn my basic calculator that uses `Math.js` and `KaTeX` and turn it into an actual math game.
+- First, I tried to picture out the layout of the website by looking at how my current HTML elements (`#input`, `#pretty`, and `#out`) are on the page.
+- Right now, the website just takes whatever the user types, uses `math.parse().toTex()` and `katex.render()` to make it look like a real math notation in the `<h2>`, and then uses `math.evaluate()` to output out the answer in the `<output>` tag.
+- I realized that to make this an actual game instead of just a calculator, I have to flip the whole logic backwards. Instead of solving whatever the user types in, the website needs to make its own math problems, output it  with `KaTeX`, and use `Math.js` in the backend to check if the user's answer is matches to the correct one.
+- Next time, I’m going to figure out how to make random math equations in JavaScript using a package from github, display them with KaTeX, and check the user's answer against `math.evaluate()`.
+
+
+
   <!--
 - Links you used today (websites, videos, etc)
 - Things you tried, progress you made, etc
