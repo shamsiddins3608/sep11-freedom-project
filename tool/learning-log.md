@@ -1,8 +1,8 @@
 # Tool Learning Log
 
-## Tool: `[Math.js](https://mathjs.org/)`
+## Tool: **[Math.js](https://mathjs.org/)**
 
-## Project: `Math Learning Game`
+## Project: **Math Learning Game**
 
 ### 10/24/26:
 
@@ -36,7 +36,7 @@ Calculator example:
   Code:
 
 ```js
-<input id="input" oninput="out.value = eval(value.replace(/(\d)\(/g, '$1*(').replace(/\^/g, '`'))">
+<input id="input" oninput="out.value = eval(value.replace(/(\d)\(/g, '$1*(').replace(/\^/g, '**'))">
 ```
 
 - Now my basic calculator works correctly, and can intake, and output large amount of values.<br>
