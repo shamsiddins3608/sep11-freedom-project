@@ -112,8 +112,16 @@ Steps:
 - I realized that to make this an actual game instead of just a calculator, I have to flip the whole logic backwards. Instead of solving whatever the user types in, the website needs to make its own math problems, output it  with `KaTeX`, and use `Math.js` in the backend to check if the user's answer is matches to the correct one.
 - Next time, I’m going to figure out how to make random math equations in JavaScript using a package from github, display them with KaTeX, and check the user's answer against `math.evaluate()`.
 
+### 12/6/26
+#### Learning Log #5
 
+- Today I began my learning by downloading the random math equation generator called [RandMatQuGea](https://github.com/richie-rich90454/RandMatQuGeA) which is a a free open source random math equation generator that covers 204 topics from arithmetic to linear algebra, it checks every answer instantly, and runs as a web app, It generates its own questions rather than asking a language model for them, so a wrong answer is never the app's fault and the same question never changes between runs.
 
+- What interested me about this project was that it uses Math.js, KaTeX, and MathJax. Since I have already experimented with Math.js and KaTeX, I wanted to see how these tools could work together to generate random math questions, display them, and check the user's answers.
+
+- Using the Random Math Question Generator I plan to make a section in the website where the User can practice random math questions based on any topic. What I like about it is that it visualizes graphs which opens many doors for my project because It is possible to include many more topics such as trigenometry.
+Example:
+![Rand](../assets/Rand.png)
   <!--
 - Links you used today (websites, videos, etc)
 - Things you tried, progress you made, etc
