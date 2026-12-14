@@ -124,6 +124,32 @@ Steps:
 
 #### Example:
 ![Rand](../assets/Rand.png)
+
+### 12/13/26
+
+#### Learning Log #6
+
+- Today I began by using the Random Math Question Generator, and wrote some code that will generate basic multiplication. Its a function that generates two random numbers ranging from 1-10, and combines them into a math expression, and then calculates it, and stores the correct answer. Katext displays the formatted question, and then compares the User's answer with it.
+```js
+function checkAnswer(){
+        let userAnswer = document.getElementById("answer").value;
+
+        if(userAnswer === ""){
+            return;
+        }
+
+        if(Number(userAnswer) === correctAnswer){
+            document.getElementById("result").textContent = "Correct!";
+        } else {
+            document.getElementById("result").textContent = "Incorrect!";
+        }
+    }
+
+    generateQuestion();
+```
+Question Example:
+![Practice Question](../assets/Practice.png)
+
   <!--
 - Links you used today (websites, videos, etc)
 - Things you tried, progress you made, etc
